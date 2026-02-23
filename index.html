@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mutuelle Yapadaj - user1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>Formulaire d'inscription à la mutuelle Yapadaj</header>
+        <form id="mutuelleForm">
+            <label>Nom : <input type="text" id="nom" required></label>
+            <label>Prénom : <input type="text" id="prenom" required></label>
+            <label>Âge : <input type="number" id="age" required></label>
+            
+            <fieldset>
+                <legend>Questionnaire de Santé :</legend>
+                <div class="q">1. Antécédents familiaux ? <input type="radio" name="q1" value="Oui" required> Oui <input type="radio" name="q1" value="Non"> Non</div>
+                <div class="q">2. Fumez-vous ? <input type="radio" name="q2" value="Oui" required> Oui <input type="radio" name="q2" value="Non"> Non</div>
+                <div class="q">3. Sédentaire ? <input type="radio" name="q3" value="Oui" required> Oui <input type="radio" name="q3" value="Non"> Non</div>
+                <div class="q">4. Médicaments chroniques ? <input type="radio" name="q4" value="Oui" required> Oui <input type="radio" name="q4" value="Non"> Non</div>
+                <div class="q">5. Hospitalisation récente ? <input type="radio" name="q5" value="Oui" required> Oui <input type="radio" name="q5" value="Non"> Non</div>
+            </fieldset>
+            
+            <button type="submit">Envoyer</button>
+        </form>
+        <div id="resultat"></div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
